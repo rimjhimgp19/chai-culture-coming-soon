@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(280deg, #f6f1eb, #efe4d8);
+    color: #3b2f2f;
+    min-height: 100vh;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.floating-bg span {
+    position: absolute;
+    display: block;
+    width: 120px;
+    height: 120px;
+    background: rgba(193, 148, 42, 0.08);
+    border-radius: 50%;
+    animation: floatBg 14s linear infinite;
+}
+.floating-bg span:nth-child(1) {
+    left: 10%;
+    animation-duration: 22s;
+    width: 140px;
+    height: 140px;
+}
+
+.floating-bg span:nth-child(2) {
+    left: 30%;
+    animation-duration: 18s;
+    width: 90px;
+    height: 90px;
+    animation-delay: -5s;
+}
+
+.floating-bg span:nth-child(3) {
+    left: 60%;
+    animation-duration: 25s;
+    width: 160px;
+    height: 160px;
+    animation-delay: -10s;
+}
+
+.floating-bg span:nth-child(4) {
+    left: 80%;
+    animation-duration: 20s;
+    width: 110px;
+    height: 110px;
+    animation-delay: -7s;
+}
+.card {
+    max-width: 600px;
+    text-align: center;
+    background: #fffaf4;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    height: 640px;
+    align-items: center;
+    
+}
+
+.logo {
+    width: 140px;
+    margin-bottom: 20px;
+    height: auto;
+}
+
+.tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #c6a14a;
+    color: #c6a14a;
+    border-radius: 50px;
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+.signup-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.signup-form input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #d6cfc7;
+    font-size: 14px;
+}
+
+.signup-form button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: none;
+    background: #c6a14a;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.signup-form button:hover {
+    background: #b08f3f;
+}
+
+.socials a {
+    margin: 0 10px;
+    color: #3b2f2f;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.socials a:hover {
+    color: #c6a14a;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .tagline {
+        font-size: 26px;
+    }
+
+    .signup-form {
+        flex-direction: column;
+    }
+
+    .signup-form button {
+        width: 100%;
+    }
+}
+@keyframes floatBg {
+    0% {
+        transform: translateY(110vh) scale(1);
+    }
+
+    100% {
+        transform: translateY(-10vh) scale(1.1);
+    }
+}
